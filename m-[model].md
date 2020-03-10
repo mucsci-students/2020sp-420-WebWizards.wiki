@@ -1,0 +1,1 @@
+The `m` folder defines the project "model" types.
